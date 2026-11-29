@@ -5,3 +5,8 @@ Mac users:
   4) run [clang++ BenCoordinates.cpp -o BenCoordinates]
   5) run [./BenCoordinates]
   6) Whehehe
+
+OR
+1) compile using VScode (using clang, but UI version) or maybe even code::blocks!?@?!?@!
+2) https://www.codeblocks.org/downloads/binaries/
+3) https://code.visualstudio.com/docs/cpp/config-clang-mac
