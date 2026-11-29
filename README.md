@@ -5,6 +5,7 @@ Mac users:
   4) run [clang++ BenCoordinates.cpp -o BenCoordinates]
   5) run [./BenCoordinates]
   6) Whehehe
+  7) lowkey, i dont know how legit this is because i'm on windows,,, probably just use the methods below
 
 OR
 1) compile using VScode (using clang, but UI version) or maybe even code::blocks!?@?!?@!
